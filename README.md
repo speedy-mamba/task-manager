@@ -551,8 +551,3 @@ Attention:  #e67e22 (Orange)
 
 ---
 
-**Date de création:** Janvier 2026  
-**Version:** 2.1 (UI/UX Professionnelle)  
-**Statut:** Production Ready (Académique)
-#   t a s k - m a n a g e r  
- 
